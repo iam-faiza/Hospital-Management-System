@@ -1,0 +1,10 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
